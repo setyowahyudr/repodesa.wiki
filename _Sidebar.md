@@ -1,4 +1,4 @@
-<h1 align="center"><br>Panduan OpenSID</h1>
+<h1 align="center"><br>Panduan Desa Jenius</h1>
 
 ### OpenSID
 - [[Home]]
