@@ -1,8 +1,10 @@
 <h1 align="center"><br>Panduan Desa Jenius</h1>
 
-### Desa Jenius
+### Simpel SPJ
 - [[Beranda]]
 - [[Instal]]
 - [[Pembaruan]]
-- [[Halaman Administrasi]]
+- [[Login]]
 ### Modul SPJ
+- [[Halaman Administrasi]]
+- [[Halaman Administrasi]]
