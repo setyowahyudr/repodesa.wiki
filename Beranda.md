@@ -3,10 +3,10 @@
 ## Beranda Aplikasi SPJ
 Halaman beranda ditampilkan setelah melakukan login ke dalam aplikasi. Adapun informasi yang ditampilkan dalam halam beranda meliputi :
 
-SPJ Kegiatan Fisik
-SPJ Kegiatan Rapat
-SPJ Kelengkapan PKT
-SPJ Gajih dan Honor
-SPJ Kelengkapan SPPD
-Grafik Prosentase Total SPJ
+1. SPJ Kegiatan Fisik
+2. SPJ Kegiatan Rapat
+3. SPJ Kelengkapan PKT
+4. SPJ Gajih dan Honor
+5. SPJ Kelengkapan SPPD
+6. Grafik Prosentase Total SPJ
 
