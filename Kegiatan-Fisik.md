@@ -1,0 +1,1 @@
+Modul ini digunakan untuk memasukkan data kegiatan fisik meliputi jenis kegiatan, RAB, Kebutuhan Material, Kebutuhan Tenaga kerja, Waktu Pelaksanaan, Buku Kas TPK.
