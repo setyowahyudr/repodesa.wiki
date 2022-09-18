@@ -6,42 +6,44 @@ Modul ini digunakan untuk memasukkan data kegiatan fisik meliputi jenis kegiatan
 ## Menggunakan Modul Masukan Kegiatan Fisik
 Klik Kegiatan Fisik > Masukan Kegiatan Fisik, seperti terlihat pada gambar ini:
 
+![](https://github.com/setyowahyudr/repodesa/blob/main/Masukan%20Kegiatan%20Fisik-01.png)
+
 
 
 ## Menambahkan Data Kegiatan Fisik
 Untuk menambahkan data kegiatan fisik, klik tombol Tambah pada pojok kanan atas.
-
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Tombol-Tambah.png)
 
 Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :
-Bidang : Diisi dengan bidan kegiatan
-Kegiatan : Diisi dengan nama kegiatan
-Pekerjaan : Diisi dengan nama pekerjaan dalam kegiatan desa
-Jangka Waktu Pekerjaan : Diisi dengan jumlah hari penyelesaian pekerjaan
-Waktu Pelaksanaan : Diisi dengan memilih nama bulan
-Tahun Anggaran : Diisi dengan memilih tahun pelaksanaan pekerjaan
-Sumber Dana : Diisi dengan sumber dana yang akan digunakan untuk melaksanakan pekerjaan
-Pagu Anggaran : Diisi dengan harga penawaran
-Lokasi Kegiatan : Diisi dengan rincian lokasi kegiatan akan dilaksanakan
-Nama Suplayer : Diisi dengan nama penganggungjawab suplayer yang akan melaksanakan pekerjaan
-Alamat Suplayer : Diisi dengan alamat lengkap suplayer
-Nama Desa : Diisi dengan nama desa suplayer
-Nama Perusahaan : Diisi dengan nama perusahaan pelaksana pekerjaan (PT/CV/UD/dll)
-Upah Pekerjaan : Diisi dengan nominal HPS (Harga Perkiraan Sendiri)
-Volume Pekerjaan : Diisi dengan volume pekerjaan
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Formulir-Tambah-Data.png)
+Bidang : Diisi dengan bidan kegiatan<br />
+Kegiatan : Diisi dengan nama kegiatan<br />
+Pekerjaan : Diisi dengan nama pekerjaan dalam kegiatan desa<br />
+Jangka Waktu Pekerjaan : Diisi dengan jumlah hari penyelesaian pekerjaan<br />
+Waktu Pelaksanaan : Diisi dengan memilih nama bulan<br />
+Tahun Anggaran : Diisi dengan memilih tahun pelaksanaan pekerjaan<br />
+Sumber Dana : Diisi dengan sumber dana yang akan digunakan untuk melaksanakan pekerjaan<br />
+Pagu Anggaran : Diisi dengan harga penawaran<br />
+Lokasi Kegiatan : Diisi dengan rincian lokasi kegiatan akan dilaksanakan<br />
+Nama Suplayer : Diisi dengan nama penganggungjawab suplayer yang akan melaksanakan pekerjaan<br />
+Alamat Suplayer : Diisi dengan alamat lengkap suplayer<br />
+Nama Desa : Diisi dengan nama desa suplayer<br />
+Nama Perusahaan : Diisi dengan nama perusahaan pelaksana pekerjaan (PT/CV/UD/dll)<br />
+Upah Pekerjaan : Diisi dengan nominal HPS (Harga Perkiraan Sendiri)<br />
+Volume Pekerjaan : Diisi dengan volume pekerjaan<br /><br />
 
-Tim Pelaksana Kegiatan
-Ketua TPK : Diisi dengan nama ketua TPK (Tim Pelaksana Kegaiatan)
-Sekretaris : Diisi dengan nama Sekretaris
-Anggota TPK 1 : Diisi dengan nama anggota TPK
-Anggaota TPk 2 : Diisi dengan nama anggota TPK
+**Tim Pelaksana Kegiatan**<br />
+Ketua TPK : Diisi dengan nama ketua TPK (Tim Pelaksana Kegaiatan)<br />
+Sekretaris : Diisi dengan nama Sekretaris<br />
+Anggota TPK 1 : Diisi dengan nama anggota TPK<br />
+Anggaota TPk 2 : Diisi dengan nama anggota TPK<br /><br />
 
-Berita Acara
-Nomor BA : Diisi dengan nomor urut Berita Acara (BA) sesuai dengan format desa masing-masing
-Hari / Tanggal : Diisi dengan tanggal berita acara. Adapun formatnya adalah bulan/hari/tahun, atau dengan klik tanda pada sebelah kanan untuk memilih tanggal.
-Waktu : Diisi dengan waktu pembuatan berita acara
-Tempat : Diisi dengan nama desa atau lokasi berita acara dibuat.
+**Berita Acara**<br />
+Nomor BA : Diisi dengan nomor urut Berita Acara (BA) sesuai dengan format desa masing-masing<br />
+Hari / Tanggal : Diisi dengan tanggal berita acara. Adapun formatnya adalah bulan/hari/tahun, atau dengan klik tanda pada sebelah kanan untuk memilih tanggal.<br />
+Waktu : Diisi dengan waktu pembuatan berita acara<br />
+Tempat : Diisi dengan nama desa atau lokasi berita acara dibuat.<br /><br />
 
 
-Apabila telah selesai mengisi data sesuai field di atas, silahkan klik tombol Tambah yang terletak di bawah formulir.
-
+Apabila telah selesai mengisi data sesuai field di atas, silahkan klik tombol Tambah yang terletak di bawah formulir.<br />
 Tombol Kosongkan digunakan untuk mengosongkan data / field yang telah terisi dan dapat digunakan apabila terjadi kesalahan dalam pengisian data dan ingin mengulangi dari awal.
