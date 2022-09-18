@@ -4,17 +4,17 @@ Modul ini digunakan untuk memasukkan data kegiatan fisik meliputi jenis kegiatan
 
 
 ## Menggunakan Modul Masukan Kegiatan Fisik
-Klik Kegiatan Fisik > Masukan Kegiatan Fisik, seperti terlihat pada gambar ini:
+Klik Kegiatan Fisik > Masukan Kegiatan Fisik, seperti terlihat pada gambar ini:<br />
 
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Masukan%20Kegiatan%20Fisik-01.png)
 
 
 
 ## Menambahkan Data Kegiatan Fisik
-Untuk menambahkan data kegiatan fisik, klik tombol Tambah pada pojok kanan atas.
+Untuk menambahkan data kegiatan fisik, klik tombol Tambah pada pojok kanan atas.<br />
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Tombol-Tambah.png)
 
-Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :
+Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :<br />
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Formulir-Tambah-Data.png)
 Bidang : Diisi dengan bidan kegiatan<br />
 Kegiatan : Diisi dengan nama kegiatan<br />
@@ -45,5 +45,5 @@ Waktu : Diisi dengan waktu pembuatan berita acara<br />
 Tempat : Diisi dengan nama desa atau lokasi berita acara dibuat.<br /><br />
 
 
-Apabila telah selesai mengisi data sesuai field di atas, silahkan klik tombol Tambah yang terletak di bawah formulir.<br />
-Tombol Kosongkan digunakan untuk mengosongkan data / field yang telah terisi dan dapat digunakan apabila terjadi kesalahan dalam pengisian data dan ingin mengulangi dari awal.
+Apabila telah selesai mengisi data sesuai field di atas, silahkan klik tombol **Tambah **yang terletak di bawah formulir.<br />
+Tombol **Kosongkan **digunakan untuk mengosongkan data / field yang telah terisi dan dapat digunakan apabila terjadi kesalahan dalam pengisian data dan ingin mengulangi dari awal.
