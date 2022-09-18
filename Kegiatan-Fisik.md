@@ -36,7 +36,7 @@ Volume Pekerjaan : Diisi dengan volume pekerjaan<br /><br />
 Ketua TPK : Diisi dengan nama ketua TPK (Tim Pelaksana Kegaiatan)<br />
 Sekretaris : Diisi dengan nama Sekretaris<br />
 Anggota TPK 1 : Diisi dengan nama anggota TPK<br />
-Anggaota TPk 2 : Diisi dengan nama anggota TPK<br /><br />
+Anggota TPk 2 : Diisi dengan nama anggota TPK<br /><br />
 
 **Berita Acara**<br />
 Nomor BA : Diisi dengan nomor urut Berita Acara (BA) sesuai dengan format desa masing-masing<br />
