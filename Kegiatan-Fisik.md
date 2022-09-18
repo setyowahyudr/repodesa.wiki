@@ -15,8 +15,8 @@ Untuk menambahkan data kegiatan fisik, klik tombol Tambah pada pojok kanan atas.
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Tombol-Tambah.png)
 
 Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :<br />
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Formulir-Tambah-Data.png)
-Bidang : Diisi dengan bidan kegiatan<br />
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Formulir-Tambah-Data.png)<br />
+Bidang : Diisi dengan bidang kegiatan<br />
 Kegiatan : Diisi dengan nama kegiatan<br />
 Pekerjaan : Diisi dengan nama pekerjaan dalam kegiatan desa<br />
 Jangka Waktu Pekerjaan : Diisi dengan jumlah hari penyelesaian pekerjaan<br />
@@ -45,5 +45,5 @@ Waktu : Diisi dengan waktu pembuatan berita acara<br />
 Tempat : Diisi dengan nama desa atau lokasi berita acara dibuat.<br /><br />
 
 
-Apabila telah selesai mengisi data sesuai field di atas, silahkan klik tombol **Tambah **yang terletak di bawah formulir.<br />
-Tombol **Kosongkan **digunakan untuk mengosongkan data / field yang telah terisi dan dapat digunakan apabila terjadi kesalahan dalam pengisian data dan ingin mengulangi dari awal.
+Apabila telah selesai mengisi data sesuai field di atas, silahkan klik tombol **Tambah** yang terletak di bawah formulir.<br />
+Tombol **Kosongkan** digunakan untuk mengosongkan data / field yang telah terisi dan dapat digunakan apabila terjadi kesalahan dalam pengisian data dan ingin mengulangi dari awal.
