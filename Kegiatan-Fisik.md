@@ -49,9 +49,11 @@ Apabila telah selesai mengisi data sesuai field di atas, silahkan klik tombol **
 Tombol **Kosongkan** digunakan untuk mengosongkan data / field yang telah terisi dan dapat digunakan apabila terjadi kesalahan dalam pengisian data dan ingin mengulangi dari awal.
 
 
-## Menambahkan Data Kegiatan Fisik
+## Cetak Data Kegiatan Fisik
 Menu ini digunakan untuk mencetak data yang telah ada di Tabel SPJ Kegiatan Fisik. Adapun format data yang tersedia yaitu :<br />
 * Semua Data (Pdf)
 * Semua Data (Excel)
 
-Apabila format Pdf yang dipilih maka secara otomatis akan menampilkan data dalam format pdf di tab baru. Ketika format excel yang dipilih maka data secara otomatis akan diunduh.
+Apabila format Pdf yang dipilih maka secara otomatis akan menampilkan data dalam format pdf di tab baru. Ketika format excel yang dipilih maka data secara otomatis akan diunduh.<br />
+
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak.png)
