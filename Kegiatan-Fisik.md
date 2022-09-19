@@ -48,7 +48,6 @@ Tempat : Diisi dengan nama desa atau lokasi berita acara dibuat.<br /><br />
 Apabila telah selesai mengisi data sesuai field di atas, silahkan klik tombol **Tambah** yang terletak di bawah formulir.<br />
 Tombol **Kosongkan** digunakan untuk mengosongkan data / field yang telah terisi dan dapat digunakan apabila terjadi kesalahan dalam pengisian data dan ingin mengulangi dari awal.
 
-
 ## Cetak Data Kegiatan Fisik
 Menu ini digunakan untuk mencetak data yang telah ada di Tabel SPJ Kegiatan Fisik. Adapun format data yang tersedia yaitu :<br />
 * Semua Data (Pdf)
@@ -57,3 +56,20 @@ Menu ini digunakan untuk mencetak data yang telah ada di Tabel SPJ Kegiatan Fisi
 Apabila format Pdf yang dipilih maka secara otomatis akan menampilkan data dalam format pdf di tab baru. Ketika format excel yang dipilih maka data secara otomatis akan diunduh.<br />
 
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak.png)
+
+## Cetak Data Kegiatan Fisik Per Satuan
+Menu ini digunakan untuk mencetak berkas atau dokumen yang ada dalam kegiatan fisik desa. Adapun pilihan berkas yang dapat dicetak antara lain :
+1 BA Evaluasi Dokumen Penawaran
+2 BA Pembukaan Lelang
+3 BA Serah Terima
+4 Pengumuman Lelang
+5 SP Pengadaan Barang
+6 SPK
+7 Surat Pelaksanaan Lelang
+8 Surat Perjanjian
+9 Surat Permintaan TPK
+
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak-Per-Data.png) <br />
+Setelah itu pengguna dapat memilih jenis dokumen yang akan dicetak seperti terlihat dalam gambar berikut ini : <br />
+
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak-Per-Data-Berkas.png)
