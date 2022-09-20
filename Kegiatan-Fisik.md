@@ -10,7 +10,7 @@ Adapun sub menu yang terdapat dalam modul Kegiatan Fisik yaitu :
 
 ![Aplikasi SPJ Kegiatan Fisik](https://github.com/setyowahyudr/repodesa/blob/43519086681c0377606339299bb6c6dceaa23db7/kegiatan-fisik-01.png)
 
-### [Masukan Kegiatan Fisik](https://github.com/setyowahyudr/repodesa/wiki/Masukan-Kegiatan-Fisik)
+## [Masukan Kegiatan Fisik](https://github.com/setyowahyudr/repodesa/wiki/Masukan-Kegiatan-Fisik)
 ***
-### [Masukan RAB](https://github.com/setyowahyudr/repodesa/wiki/Masukan-Kegiatan-Fisik)
+## [Masukan RAB](https://github.com/setyowahyudr/repodesa/wiki/Masukan-Kegiatan-Fisik)
 ***
