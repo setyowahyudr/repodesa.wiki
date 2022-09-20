@@ -73,3 +73,14 @@ Menu ini digunakan untuk mencetak berkas atau dokumen yang ada dalam kegiatan fi
 Setelah itu pengguna dapat memilih jenis dokumen yang akan dicetak seperti terlihat dalam gambar berikut ini : <br />
 
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak-Per-Data-Berkas.png)
+
+## Mengubah Data Kegiatan Fisik
+Untuk melakukan perubahan atau perbaikan data kegiatan fisik, dapat dilakukan dengan cara klik ikon pena dalam pada kolom aksi di tabel data kegiatan fisik.
+
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Ubah-Data.png)<br /><br />
+
+Lalu ubahlah data yang terdapat dalam formulir data kegiatan fisik, apabila telah selesai diubah silahkan klik tombol **Ubah**. Apabila ingin mengembalikan perubahan ke data sebelumnya, silahkan klik tombol **Kembalikan**<br /><br />
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Ubah-Data-Simpan.png)
+
+
+
