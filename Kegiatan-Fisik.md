@@ -83,4 +83,15 @@ Lalu ubahlah data yang terdapat dalam formulir data kegiatan fisik, apabila tela
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Ubah-Data-Simpan.png)
 
 
+## Menghapus Data Kegiatan Fisik
+Untuk melakukan penghapusan data kegiatan fisik, dapat dilakukan dengan dua cara yaitu :<br />
+1. Klik tombol dengan ikon tempat sampah pada kolom aksi.<br />
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menghapus-Satu-Data.png)<br /><br />
+Setelah itu akan tampil konfirmasi penghapusan. Silahkan pilih **Yes** untuk menghapus dan **No** untuk kembali ke sebelumnya.<br /><br />
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menghapus-Satu-Data-Konfirmasi.png)<br /><br />
+
+2. Klik tanda kolom ceklist pada kolom sebelah kanan kolom No. (Nomor) lalu klik Hapus / Bulk pada pojok kanan atas (tombol warna merah).<br />
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menghapus-Data.png)
+
+Perbedaan dari kedua cara tersebut adalah jumlah data yang bisa dihapus. Jika menggunakan tombol hapus pada kolom aksi hanya akan terhapus pada satu data saja, sedangkan jika dipilih dengan tanda ceklis bisa dihapus lebih dari satu data.<br /><br />
 
