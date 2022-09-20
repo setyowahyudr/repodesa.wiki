@@ -70,7 +70,7 @@ Setelah itu pengguna dapat memilih jenis dokumen yang akan dicetak seperti terli
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak-Per-Data-Berkas.png)
 
 ## Mengubah Data Kegiatan Fisik
-Untuk melakukan perubahan atau perbaikan data kegiatan fisik, dapat dilakukan dengan cara klik ikon pena dalam pada kolom aksi di tabel data kegiatan fisik.
+Untuk melakukan perubahan atau perbaikan data kegiatan fisik, dapat dilakukan dengan cara klik ikon pena pada kolom aksi di tabel data kegiatan fisik.
 
 ![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Ubah-Data.png)<br /><br />
 
