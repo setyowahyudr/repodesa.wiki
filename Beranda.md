@@ -10,3 +10,5 @@ Halaman beranda ditampilkan setelah melakukan login ke dalam aplikasi. Adapun in
 5. SPJ Kelengkapan SPPD
 6. Grafik Prosentase Total SPJ
 
+### SPJ Kegiatan Fisik
+
