@@ -20,3 +20,12 @@ Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai beri
 
 Kemudian klik tombol **Tambah** untuk menyimpan data, klik **Kosongkan** untuk membersihkan data yang telah diisi dalam formulir.<br/>
 Apabila ingin kembali ke halaman sebelumnya silahkan klik ikon **tanda panah** di sebelah kiri judul formulir (Kegiatan Fisik | Kebutuhan Material).<br/>
+
+## Cetak Data Kebutuhan Material
+Menu ini digunakan untuk mencetak data Kebutuhan Material yang telah ada di Tabel Kebutuhan Material. Adapun format data yang tersedia yaitu :<br />
+* Pilih Data Tertentu (Pdf)
+* Semua Data (Pdf)
+* Semua Data (Excel)
+
+Apabila format Pdf yang dipilih maka secara otomatis akan menampilkan data dalam format pdf di tab baru. Ketika format excel yang dipilih maka data secara otomatis akan diunduh.<br />
+![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Masukan-RAB-Cetak-Semua.png)<br /><br />
