@@ -1,5 +1,5 @@
 ## Menggunakan Menu Kebutuhan Material
-Klik Kegiatan Fisik > Kebtuhan Material, seperti terlihat pada gambar ini:<br /><br />
+Klik Kegiatan Fisik > Kebutuhan Material, seperti terlihat pada gambar ini:<br /><br />
 ![](https://github.com/setyowahyudr/repodesa/blob/6ab2ab80ef80058619aedfcd3c9aa3637a3f5676/Kegiatan-Fisik-Kebutuhan-Material.png)
 
 ## Menambahkan Data Kebutuhan Material
