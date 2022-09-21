@@ -18,3 +18,5 @@ Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai beri
 **Jumlah Dari Luar Desa :** Diisi dengan jumlah barang yang bersumber dari luar desa sendiri.<br />
 **Cara Pengadaan :** Diisi dengan memilih cara pengadaan barang.<br/>
 
+Kemudian klik tombol **Tambah** untuk menyimpan data, klik **Kosongkan** untuk membersihkan data yang telah diisi dalam formulir.<br/>
+Apabila ingin kembali ke halaman sebelumnya silahkan klik ikon **tanda panah** di sebelah kiri judul formulir (Kegiatan Fisik | Kebutuhan Material).<br/>
