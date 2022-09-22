@@ -28,9 +28,9 @@ Menu ini digunakan untuk mencetak data Kebutuhan Material yang telah ada di Tabe
 * Semua Data (Pdf)
 * Semua Data (Excel)
 
-![](https://user-images.githubusercontent.com/113287309/191660067-ea284670-a257-4c22-8f46-08914925ab3b.png)<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191848561-fc79f18c-8b05-43b5-ba12-1ff8ba94a565.png)<br /><br />
 
-Perbedaan dari ketiga pilah tersebut adalah :<br/>
+Perbedaan dari ketiga pilihan tersebut adalah :<br/>
 1. Jika menu cetak Pilih Data Tertentu (Pdf) dipilih maka akan tampil dialog baru sebagai berikut :
 ![](https://user-images.githubusercontent.com/113287309/191787697-2673e0bc-e322-4a73-a98b-8f4a55049923.png)<br />
 Kemudian pilih Kegiatan Fisik yang sebelumnya telah dimasukkan lalu klik **Unduh**. Maka akan tampil dokumen kebutuhan tenaga kerja berdasarkan kegiatan fisik yang telah dipilih dengan format pdf pada tab baru.<br />
@@ -45,3 +45,16 @@ Untuk melakukan perubahan atau perbaikan data kebutuhan tenaga kerja, dapat dila
 
 Lalu ubahlah data yang terdapat dalam formulir data kebutuhan tenaga kerja, apabila telah selesai diubah silahkan klik tombol **Ubah** untuk menyimpan data. Apabila ingin mengembalikan perubahan ke data sebelumnya, silahkan klik tombol **Kembalikan**<br /><br />
 ![](https://user-images.githubusercontent.com/113287309/191789944-215e0046-b815-47b5-9279-90c097b4267e.png)
+
+## Menghapus Data Kebutuhan Tenaga Kerja
+Untuk melakukan penghapusan data kebutuhan tenaga kerja, dapat dilakukan dengan dua cara yaitu :<br />
+1. Klik tombol dengan ikon tempat sampah pada kolom aksi.<br />
+![](https://user-images.githubusercontent.com/113287309/191791376-5d920d0c-2128-4787-a468-d89143d3d0fe.png)<br /><br />
+Setelah itu akan tampil konfirmasi penghapusan. Silahkan pilih **Yes** untuk menghapus dan **No** untuk kembali ke sebelumnya.<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191850496-23a67384-423d-4909-901b-f4c60ded2c37.png)<br /><br />
+
+2. Klik tanda kolom ceklist pada kolom sebelah kiri kolom No. (Nomor) lalu klik Hapus / Bulk pada pojok kanan atas (tombol warna merah).<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191851035-e810d2b9-f927-45bb-a67d-6e8026ebf7f6.png)
+
+Perbedaan dari kedua cara tersebut adalah jumlah data yang bisa dihapus. Jika menggunakan tombol hapus pada kolom aksi hanya akan terhapus pada satu data saja, sedangkan jika dipilih dengan tanda ceklis bisa dihapus lebih dari satu data.<br /><br />
+
