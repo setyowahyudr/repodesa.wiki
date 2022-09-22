@@ -1,31 +1,31 @@
 ## Masukan Kegiatan Fisik
 Klik Kegiatan Fisik > Masukan Kegiatan Fisik, seperti terlihat pada gambar ini:<br />
 
-![](https://github.com/setyowahyudr/repodesa/blob/main/Masukan%20Kegiatan%20Fisik-01.png)
+![](https://user-images.githubusercontent.com/113287309/191509821-47973df5-7aa7-40a3-8935-96aa399aaf7d.png)
 
 
 
 ## Menambahkan Data Kegiatan Fisik
 Untuk menambahkan data kegiatan fisik, klik tombol Tambah pada pojok kanan atas.<br />
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Tombol-Tambah.png)
+![](https://user-images.githubusercontent.com/113287309/191509806-8c318f67-6713-47ab-97b5-be3a4872debd.png)
 
-Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :<br />
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Formulir-Tambah-Data.png)<br />
-Bidang : Diisi dengan bidang kegiatan<br />
-Kegiatan : Diisi dengan nama kegiatan<br />
-Pekerjaan : Diisi dengan nama pekerjaan dalam kegiatan desa<br />
-Jangka Waktu Pekerjaan : Diisi dengan jumlah hari penyelesaian pekerjaan<br />
-Waktu Pelaksanaan : Diisi dengan memilih nama bulan<br />
-Tahun Anggaran : Diisi dengan memilih tahun pelaksanaan pekerjaan<br />
-Sumber Dana : Diisi dengan sumber dana yang akan digunakan untuk melaksanakan pekerjaan<br />
-Pagu Anggaran : Diisi dengan harga penawaran<br />
-Lokasi Kegiatan : Diisi dengan rincian lokasi kegiatan akan dilaksanakan<br />
-Nama Suplayer : Diisi dengan nama penganggungjawab suplayer yang akan melaksanakan pekerjaan<br />
-Alamat Suplayer : Diisi dengan alamat lengkap suplayer<br />
-Nama Desa : Diisi dengan nama desa suplayer<br />
-Nama Perusahaan : Diisi dengan nama perusahaan pelaksana pekerjaan (PT/CV/UD/dll)<br />
-Upah Pekerjaan : Diisi dengan nominal HPS (Harga Perkiraan Sendiri)<br />
-Volume Pekerjaan : Diisi dengan volume pekerjaan<br /><br />
+Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191509729-a08cc5b1-a391-4cf8-b934-9c5afd89c79f.png)<br />
+**Bidang :** Diisi dengan bidang kegiatan<br />
+**Kegiatan :** Diisi dengan nama kegiatan<br />
+**Pekerjaan :** Diisi dengan nama pekerjaan dalam kegiatan desa<br />
+**Jangka Waktu Pekerjaan :** Diisi dengan jumlah hari penyelesaian pekerjaan<br />
+**Waktu Pelaksanaan :** Diisi dengan memilih nama bulan<br />
+**Tahun Anggaran :** Diisi dengan memilih tahun pelaksanaan pekerjaan<br />
+**Sumber Dana :** Diisi dengan sumber dana yang akan digunakan untuk melaksanakan pekerjaan<br />
+**Pagu Anggaran :** Diisi dengan harga penawaran<br />
+**Lokasi Kegiatan :** Diisi dengan rincian lokasi kegiatan akan dilaksanakan<br />
+**Nama Suplayer :** Diisi dengan nama penganggungjawab suplayer yang akan melaksanakan pekerjaan<br />
+**Alamat Suplayer :** Diisi dengan alamat lengkap suplayer<br />
+**Nama Desa :** Diisi dengan nama desa suplayer<br />
+**Nama Perusahaan :** Diisi dengan nama perusahaan pelaksana pekerjaan (PT/CV/UD/dll)<br />
+**Upah Pekerjaan :** Diisi dengan nominal HPS (Harga Perkiraan Sendiri)<br />
+**Volume Pekerjaan :** Diisi dengan volume pekerjaan<br /><br />
 
 **Tim Pelaksana Kegiatan**<br />
 Ketua TPK : Diisi dengan nama ketua TPK (Tim Pelaksana Kegaiatan)<br />
@@ -50,43 +50,43 @@ Menu ini digunakan untuk mencetak data yang telah ada di Tabel SPJ Kegiatan Fisi
 
 Apabila format Pdf yang dipilih maka secara otomatis akan menampilkan data dalam format pdf di tab baru. Ketika format excel yang dipilih maka data secara otomatis akan diunduh.<br />
 
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak.png)
+![](https://user-images.githubusercontent.com/113287309/191509797-a09ca974-2474-4d3b-b64f-ad5f372be69a.png)
 
 ## Cetak Data Kegiatan Fisik Per Satuan
-Menu ini digunakan untuk mencetak berkas atau dokumen yang ada dalam kegiatan fisik desa. Adapun pilihan berkas yang dapat dicetak antara lain :
-1 BA Evaluasi Dokumen Penawaran
-2 BA Pembukaan Lelang
-3 BA Serah Terima
-4 Pengumuman Lelang
-5 SP Pengadaan Barang
-6 SPK
-7 Surat Pelaksanaan Lelang
-8 Surat Perjanjian
-9 Surat Permintaan TPK
+Menu ini digunakan untuk mencetak berkas atau dokumen yang ada dalam kegiatan fisik desa. Adapun catra dan pilihan berkas yang dapat dicetak antara lain sebagai berikut :
+1. BA Evaluasi Dokumen Penawaran
+2. BA Pembukaan Lelang
+3. BA Serah Terima
+4. Pengumuman Lelang
+5. SP Pengadaan Barang
+6. SPK
+7. Surat Pelaksanaan Lelang
+8. Surat Perjanjian
+9. Surat Permintaan TPK
 
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak-Per-Data.png) <br />
+![](https://user-images.githubusercontent.com/113287309/191509801-a3034ec3-e6cf-4787-aa4a-577cf5562bb8.png)<br />
 Setelah itu pengguna dapat memilih jenis dokumen yang akan dicetak seperti terlihat dalam gambar berikut ini : <br />
 
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menu-Cetak-Per-Data-Berkas.png)
+![](https://user-images.githubusercontent.com/113287309/191509802-9c40bafe-bef4-4912-b68b-877a71145818.png)
 
 ## Mengubah Data Kegiatan Fisik
 Untuk melakukan perubahan atau perbaikan data kegiatan fisik, dapat dilakukan dengan cara klik ikon pena pada kolom aksi di tabel data kegiatan fisik.
 
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Ubah-Data.png)<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191509809-4c44e9e7-2cf3-4e56-9a6d-a4a7cebd3492.png)<br /><br />
 
 Lalu ubahlah data yang terdapat dalam formulir data kegiatan fisik, apabila telah selesai diubah silahkan klik tombol **Ubah**. Apabila ingin mengembalikan perubahan ke data sebelumnya, silahkan klik tombol **Kembalikan**<br /><br />
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Ubah-Data-Simpan.png)
+![](https://user-images.githubusercontent.com/113287309/191509816-e38754cb-44ec-49d9-b4cf-d8e6869cbcec.png)
 
 
 ## Menghapus Data Kegiatan Fisik
 Untuk melakukan penghapusan data kegiatan fisik, dapat dilakukan dengan dua cara yaitu :<br />
 1. Klik tombol dengan ikon tempat sampah pada kolom aksi.<br />
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menghapus-Satu-Data.png)<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191509775-894d1da3-41fd-41dc-b0a6-92c477368d64.png)<br /><br />
 Setelah itu akan tampil konfirmasi penghapusan. Silahkan pilih **Yes** untuk menghapus dan **No** untuk kembali ke sebelumnya.<br /><br />
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menghapus-Satu-Data-Konfirmasi.png)<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191509778-68db4d3a-6732-4190-ad83-5600e6565479.png)<br /><br />
 
 2. Klik tanda kolom ceklist pada kolom sebelah kiri kolom No. (Nomor) lalu klik Hapus / Bulk pada pojok kanan atas (tombol warna merah).<br />
-![](https://github.com/setyowahyudr/repodesa/blob/main/Kegiatan-Fisik-Menghapus-Data.png)
+![](https://user-images.githubusercontent.com/113287309/191509763-7cdd2cf6-6c60-4862-8755-ddaece89a93d.png)
 
 Perbedaan dari kedua cara tersebut adalah jumlah data yang bisa dihapus. Jika menggunakan tombol hapus pada kolom aksi hanya akan terhapus pada satu data saja, sedangkan jika dipilih dengan tanda ceklis bisa dihapus lebih dari satu data.<br /><br />
 
