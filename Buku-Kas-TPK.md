@@ -43,12 +43,12 @@ Lalu ubahlah data yang terdapat dalam formulir data waktu pelaksanaan, apabila t
 ## Menghapus Data Buku Kas TPK
 Untuk melakukan penghapusan data Buku Kas TPK, dapat dilakukan dengan dua cara yaitu :<br />
 1. Klik tombol dengan ikon tempat sampah pada kolom aksi.<br />
-![](https://user-images.githubusercontent.com/113287309/191890133-3b802769-0751-4c94-be94-8909831e1ebe.png)<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191914222-7159c5c4-39d9-4902-8d4f-1155ffc7b796.png)<br /><br />
 Setelah itu akan tampil konfirmasi penghapusan. Silahkan pilih **Yes** untuk menghapus dan **No** untuk kembali ke sebelumnya.<br /><br />
-![](https://user-images.githubusercontent.com/113287309/191890130-3532668a-739e-46a8-a0dd-3c7e245e315c.png)<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191914469-d06bf9fb-db9d-4dbb-8c43-2b1941d55e3f.png)<br /><br />
 
 2. Klik tanda kolom ceklist pada kolom sebelah kiri kolom No. (Nomor) lalu klik Hapus / Bulk pada pojok kanan atas (tombol warna merah).<br /><br />
-![](https://user-images.githubusercontent.com/113287309/191891248-59a9512e-3241-404f-b4cc-dbfc855ee71f.png)
+![](https://user-images.githubusercontent.com/113287309/191914934-de7db784-7fe8-4126-950a-0874ba463bbb.png)
 
 Perbedaan dari kedua cara tersebut adalah jumlah data yang bisa dihapus. Jika menggunakan tombol hapus pada kolom aksi hanya akan terhapus pada satu data saja, sedangkan jika dipilih dengan tanda ceklist bisa dihapus lebih dari satu data.<br /><br />
 
