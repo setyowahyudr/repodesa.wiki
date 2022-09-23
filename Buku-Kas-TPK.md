@@ -3,7 +3,7 @@ Klik Kegiatan Fisik > Buku Kas TPK, seperti terlihat pada gambar ini:<br /><br /
 ![](https://user-images.githubusercontent.com/113287309/191904224-cad8a37e-b9fb-4b27-8a0b-11a291f14b5c.png)<br/>
 
 ## Menambahkan Data Buku Kas TPK
-Untuk menambahkan data waktu pelaksanaan, klik tombol Tambah pada pojok kanan atas.<br /><br />
+Untuk menambahkan data buku kas TPK, klik tombol Tambah pada pojok kanan atas.<br /><br />
 ![](https://user-images.githubusercontent.com/113287309/191904769-21d144d8-1e68-4e6c-9096-ca7be98e81cf.png)<br />
 
 Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :<br /><br />
