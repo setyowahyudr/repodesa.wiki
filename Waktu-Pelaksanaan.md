@@ -22,11 +22,11 @@ Apabila ingin kembali ke halaman sebelumnya silahkan klik ikon **tanda panah** d
 Menu ini digunakan untuk mencetak data Waktu Pelaksanaan Pekerjaan yang telah ada di Tabel Waktu Pelaksanaan. Adapun format data yang tersedia yaitu :<br />
 * Pilih Data Tertentu (Pdf)
 * Semua Data (Pdf)
-* Semua Data (Excel)<br />
+* Semua Data (Excel)<br /><br />
 ![](https://user-images.githubusercontent.com/113287309/191889201-24c34783-0cbc-4c9d-8ba4-a5706114a007.png)<br />
 
 Perbedaan dari ketiga pilihan tersebut adalah :<br/>
-1. Jika menu cetak Pilih Data Tertentu (Pdf) dipilih maka akan tampil dialog baru sebagai berikut :
+1. Jika menu cetak Pilih Data Tertentu (Pdf) dipilih maka akan tampil dialog baru sebagai berikut :<br />
 ![](https://user-images.githubusercontent.com/113287309/191889374-7a39005d-321d-414d-87bc-dc4320c496ae.png)<br />
 Kemudian pilih Kegiatan Fisik yang sebelumnya telah dimasukkan lalu klik **Unduh**. Maka akan tampil dokumen waktu pelaksanaan berdasarkan kegiatan fisik yang telah dipilih dengan format pdf pada tab baru.<br />
 Untuk keluar kembali ke sebelumnya klik **Keluar**.
@@ -40,3 +40,15 @@ Untuk melakukan perubahan atau perbaikan data waktu pelaksanaan, dapat dilakukan
 
 Lalu ubahlah data yang terdapat dalam formulir data waktu pelaksanaan, apabila telah selesai diubah silahkan klik tombol **Ubah** untuk menyimpan data. Apabila ingin mengembalikan perubahan ke data sebelumnya, silahkan klik tombol **Kembalikan**<br /><br />
 ![](https://user-images.githubusercontent.com/113287309/191889813-d11c620f-4b26-4c80-b27c-51af1df8001f.png)
+
+## Menghapus Data Waktu Pelaksanaan
+Untuk melakukan penghapusan data waktu pelaksanaan, dapat dilakukan dengan dua cara yaitu :<br />
+1. Klik tombol dengan ikon tempat sampah pada kolom aksi.<br />
+![](https://user-images.githubusercontent.com/113287309/191890133-3b802769-0751-4c94-be94-8909831e1ebe.png)<br /><br />
+Setelah itu akan tampil konfirmasi penghapusan. Silahkan pilih **Yes** untuk menghapus dan **No** untuk kembali ke sebelumnya.<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191890130-3532668a-739e-46a8-a0dd-3c7e245e315c.png)<br /><br />
+
+2. Klik tanda kolom ceklist pada kolom sebelah kiri kolom No. (Nomor) lalu klik Hapus / Bulk pada pojok kanan atas (tombol warna merah).<br /><br />
+![](https://user-images.githubusercontent.com/113287309/191891248-59a9512e-3241-404f-b4cc-dbfc855ee71f.png)
+
+Perbedaan dari kedua cara tersebut adalah jumlah data yang bisa dihapus. Jika menggunakan tombol hapus pada kolom aksi hanya akan terhapus pada satu data saja, sedangkan jika dipilih dengan tanda ceklist bisa dihapus lebih dari satu data.<br /><br />
