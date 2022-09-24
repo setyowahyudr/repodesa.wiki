@@ -14,3 +14,5 @@ Adapun sub menu yang terdapat dalam modul Kegiatan Fisik yaitu :
 ## [Masukan RAB](https://github.com/setyowahyudr/repodesa/wiki/Masukan-RAB)
 ## [Kebutuhan Material](https://github.com/setyowahyudr/repodesa/wiki/Kebutuhan-Material)
 ## [Kebutuhan Tenaga Kerja](https://github.com/setyowahyudr/repodesa/wiki/Kebutuhan-Tenaga-Kerja)
+## [Waktu Pelaksanaan](https://github.com/setyowahyudr/repodesa/wiki/Waktu-Pelaksanaan)
+## [Buku Kas TPK](https://github.com/setyowahyudr/repodesa/wiki/Buku-Kas-TPK)
