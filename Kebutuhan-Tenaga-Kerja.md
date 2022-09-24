@@ -23,7 +23,7 @@ Kemudian klik tombol **Tambah** untuk menyimpan data, klik **Kosongkan** untuk m
 Apabila ingin kembali ke halaman sebelumnya silahkan klik ikon **tanda panah** di sebelah kiri judul formulir (Kegiatan Fisik | Kebutuhan Tenaga Kerja).<br/>
 
 ## Cetak Data Kebutuhan Tenaga Kerja
-Menu ini digunakan untuk mencetak data Kebutuhan Material yang telah ada di Tabel Kebutuhan Material. Adapun format data yang tersedia yaitu :<br />
+Menu ini digunakan untuk mencetak data Kebutuhan Tenaga Kerja yang telah ada di Tabel Kebutuhan Material. Adapun format data yang tersedia yaitu :<br />
 * Pilih Data Tertentu (Pdf)
 * Semua Data (Pdf)
 * Semua Data (Excel)
