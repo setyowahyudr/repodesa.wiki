@@ -3,7 +3,7 @@ Klik Menu Kegiatan PKT yang berada di sebelah kiri, seperti terlihat pada gambar
 ![](https://user-images.githubusercontent.com/113287309/192082620-011e426f-6074-4938-94df-e54e29b821e5.png)<br/>
 
 ## Menambahkan Data PKT
-Untuk menambahkan data kegiatan rapat, klik tombol Tambah pada pojok kanan atas.<br /><br />
+Untuk menambahkan data kegiatan PKT, klik tombol Tambah pada pojok kanan atas.<br /><br />
 ![](https://user-images.githubusercontent.com/113287309/192082849-aa37e4c8-ef4b-4ff6-b127-16e8269e9eed.png)<br />
 
 Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :<br /><br />
