@@ -17,7 +17,7 @@ Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai beri
 **Bulan Pembayaran :** Diisi dengan periode pembayaran / bulan pembayaran. Klik untuk memilih nama bulan.<br />
 
 ## Cetak Data Pembayaran Gaji dan Honor
-Menu ini digunakan untuk mencetak data Kebutuhan Material yang telah ada di Tabel Kebutuhan Material. Adapun format data yang tersedia yaitu :<br />
+Menu ini digunakan untuk mencetak data Pembayaran Gaji dan Honor yang telah ada di Tabel Pembayaran Gaji dan Honor. Adapun format data yang tersedia yaitu :<br />
 * Pilih Data Tertentu (Pdf)
 * Semua Data (Pdf)
 * Semua Data (Excel)
