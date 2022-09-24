@@ -48,3 +48,15 @@ Lalu ubahlah data yang terdapat dalam formulir data Kelengkapan SPPD, apabila te
 Klik tanda panah pada sebelah kiri **Data SPJ Kelengkapan SPPD** untuk kembali ke halaman sebelumnya. <br />
 Apabila ingin mengembalikan perubahan ke data sebelumnya, silahkan klik tombol **Kembalikan**<br /><br />
 ![](https://user-images.githubusercontent.com/113287309/192091478-05083c35-b9c1-4ccc-ad89-8d6c23a6c8f7.png)
+
+## Menghapus Data Kelengkapan SPJ
+Untuk melakukan penghapusan data Kelengkapan SPJ, dapat dilakukan dengan dua cara yaitu :<br />
+1. Klik tombol dengan ikon tempat sampah pada kolom aksi.<br />
+![](https://user-images.githubusercontent.com/113287309/192091735-de23a1de-cc90-4b4d-a810-fd05e3871c23.png)<br /><br />
+Setelah itu akan tampil konfirmasi penghapusan. Silahkan pilih **Yes** untuk menghapus dan **No** untuk kembali ke sebelumnya.<br /><br />
+![](https://user-images.githubusercontent.com/113287309/192091782-34019603-aafd-47e1-b4c1-ec8a97ff6a8b.png)<br /><br />
+
+2. Klik tanda kolom ceklist pada kolom sebelah kiri kolom No. (Nomor) lalu klik Hapus / Bulk pada pojok kanan atas (tombol warna merah).<br /><br />
+![](https://user-images.githubusercontent.com/113287309/192091859-c1ddc968-76f6-45eb-8835-d79abe97bb58.png)
+
+Perbedaan dari kedua cara tersebut adalah jumlah data yang bisa dihapus. Jika menggunakan tombol hapus pada kolom aksi hanya akan terhapus pada satu data saja, sedangkan jika dipilih dengan tanda ceklist bisa dihapus lebih dari satu data.<br /><br />
