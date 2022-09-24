@@ -9,7 +9,6 @@ Untuk menambahkan data kegiatan rapat, klik tombol Tambah pada pojok kanan atas.
 Setelah itu akan tampil formulir yang harus diisi dengan keterangan sebagai berikut ini :<br /><br />
 ![](https://user-images.githubusercontent.com/113287309/192083316-d0d5fd0b-e29f-47a0-b81d-c16ece61f943.png)<br /><br />
 
-
 **Nama Kegiatan PKT :** Diisi dengan nama kegiatan Padat Karya Tunai<br />
 **Lokasi Kegiatan :** Diisi dengan lokasi kegiatan PKT dilakukan<br />
 **Nama TPK :** Diisi dengan nama TPK (Tim Pelaksana Kegiatan/Tim Pengelola Kegiatan)<br /><br />
@@ -41,5 +40,25 @@ Perbedaan dari kedua pilihan tersebut adalah :<br/>
 ## Melihat Detil Data Kegiatan PKT
 Untuk dapat melihat detil data kegiatan PKT dapat dilakukan dengan cara klik ikon informasi (huruf i) pada kolom aksi di tabel data Kegiatan TPK pada baris kegiatan TPK. <br />
 ![](https://user-images.githubusercontent.com/113287309/192083900-035aff82-75fb-4cd6-b250-fdaa1f78ad5d.png)<br/>
-Kemudian akan tampil rincian / detil kegiatan PKT yang dipilih. Klik **Keluar** untuk kembali ke sebelumnya.<br/>
-![](https://user-images.githubusercontent.com/113287309/192083991-75a30a35-9336-408c-b63d-dd0d1fa85b39.png)
+Kemudian akan tampil rincian / detil kegiatan PKT yang dipilih. Klik **Keluar** atau tanda silang **X** pada pojok kanan atas untuk kembali ke sebelumnya.<br/><br/>
+![](https://user-images.githubusercontent.com/113287309/192083991-75a30a35-9336-408c-b63d-dd0d1fa85b39.png)<br />
+
+## Mengubah Data Kegiatan PKT
+Untuk melakukan perubahan atau perbaikan data Kegiatan PKT, dapat dilakukan dengan cara klik ikon pena pada kolom aksi di tabel data Kegiatan PKT. Klik pada baris data yang ingin dirubah. <br />
+![](https://user-images.githubusercontent.com/113287309/192084155-2575500a-c851-4476-8a6a-0750fdfd581e.png)<br /><br />
+
+Lalu ubahlah data yang terdapat dalam formulir data kegiatan PKT, apabila telah selesai diubah silahkan klik tombol **Ubah** untuk menyimpan data. Apabila ingin mengembalikan perubahan ke data sebelumnya, silahkan klik tombol **Kembalikan**<br /><br />
+![](https://user-images.githubusercontent.com/113287309/192084338-fc513cf7-53fa-4430-98d0-10417fd4e539.png)
+
+
+## Menghapus Data Kegiatan PKT
+Untuk melakukan penghapusan data Kegiatan PKT, dapat dilakukan dengan dua cara yaitu :<br />
+1. Klik tombol dengan ikon tempat sampah pada kolom aksi.<br />
+![](https://user-images.githubusercontent.com/113287309/192084541-67c94fd8-fbb4-4716-870a-1db63af5c0aa.png)<br /><br />
+Setelah itu akan tampil konfirmasi penghapusan. Silahkan pilih **Yes** untuk menghapus dan **No** untuk kembali ke sebelumnya.<br /><br />
+![](https://user-images.githubusercontent.com/113287309/192084578-1b7f0230-ef12-4a14-b6ed-b9c5bda50cd4.png)<br /><br />
+
+2. Klik tanda kolom ceklist pada kolom sebelah kiri kolom No. (Nomor) lalu klik Hapus / Bulk pada pojok kanan atas (tombol warna merah).<br /><br />
+![](https://user-images.githubusercontent.com/113287309/192084736-724a0cbe-90d8-41af-923e-8263528b655a.png)
+
+Perbedaan dari kedua cara tersebut adalah jumlah data yang bisa dihapus. Jika menggunakan tombol hapus pada kolom aksi hanya akan terhapus pada satu data saja, sedangkan jika dipilih dengan tanda ceklist bisa dihapus lebih dari satu data.<br /><br />
