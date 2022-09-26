@@ -10,6 +10,7 @@ Kemudian klik tombol **Masuk** atau tekan **Enter** pada keyboard.
 Apabila nama pengguna dan sandi terima maka akan diarahkan kepada pilihan modul SPJ seperti terlihat dalam gambar berikut ini : <br /><br />
 ![](https://user-images.githubusercontent.com/113287309/192213499-4bdc9042-aa7a-42ec-adf0-f83d0d5ac018.png)
 
-Silahkan klik modul / menu SPJ yang tesedia untuk memulai menggunakan Aplikasi SPJ Desa Jenius.<br /><br />
+Silahkan klik modul / menu SPJ yang tesedia untuk memulai menggunakan Aplikasi SPJ Desa Jenius.<br />
+Setelah modul SPJ dipilih, Anda akan diarahkan ke halaman dasbor.
 
 ## [Halaman Dasbor](https://github.com/setyowahyudr/repodesa/wiki)
