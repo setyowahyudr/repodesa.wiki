@@ -11,3 +11,5 @@ Apabila nama pengguna dan sandi terima maka akan diarahkan kepada pilihan modul 
 ![](https://user-images.githubusercontent.com/113287309/192213499-4bdc9042-aa7a-42ec-adf0-f83d0d5ac018.png)
 
 Silahkan klik modul / menu SPJ yang tesedia untuk memulai menggunakan Aplikasi SPJ Desa Jenius.<br /><br />
+
+## [Halaman Dasbor](https://github.com/setyowahyudr/repodesa/wiki)
