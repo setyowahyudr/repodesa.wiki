@@ -14,7 +14,7 @@ Halaman beranda ditampilkan setelah melakukan login ke dalam aplikasi. Adapun in
 Halaman dasbor juga memuat menu dari Aplikasi SPJ secara keseluruhan yang termuat dalam layar sebelah kiri.
 1. Kegiatan Fisik; digunakan untuk mengolah data Kegiatan Fisik.
 2. Kegiatan Rapat; digunakan untuk mengolah data Kegiatan Rapat.
-3. Kegiatan PKT; digunakan untuk mengolah data Kegiatan Padata Karya Tunai (PKT).
+3. Kegiatan PKT; digunakan untuk mengolah data Kegiatan Padat Karya Tunai (PKT).
 4. Bayar Gaji dan Honor; digunakan untuk mengolah data pembayaran Gaji dan Honor.
 5. Kelengkapan SPPD; digunakan untuk mengolah data Surat Perintah Perjalanan Dinas (SPPD).
 
