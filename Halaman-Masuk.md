@@ -1,5 +1,5 @@
 ## Aplikasi SPJ Desa Jenius
-Aplikasi SPJ Desa Jenius dapat diakses menggunakan browser yang tersedia di komputer atau gadget masing-masing. Silahkan buka browser yang terdia kemudian isikan alamat Aplikasi SPJ Desa Jenius pada bagian Address Bar (kolom alamat) lalu tekan Enter. Maka akan tampil halaman masuk (login) aplikasi seperti gambar berikut ini: <br />
+Aplikasi SPJ Desa Jenius dapat diakses menggunakan browser yang tersedia di komputer atau gadget masing-masing. Silahkan buka browser yang tersedia kemudian isikan alamat Aplikasi SPJ Desa Jenius pada bagian Address Bar (kolom alamat) lalu tekan Enter. Maka akan tampil halaman masuk (login) aplikasi seperti gambar berikut ini: <br />
 
 ![](https://user-images.githubusercontent.com/113287309/192212834-2ee23b86-13b2-4e4b-8481-d9098c0c2cbb.png)<br /><br />
 
