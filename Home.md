@@ -18,7 +18,7 @@ Halaman dasbor juga memuat menu dari Aplikasi SPJ secara keseluruhan yang termua
 4. Bayar Gaji dan Honor; digunakan untuk mengolah data pembayaran Gaji dan Honor.
 5. Kelengkapan SPPD; digunakan untuk mengolah data Surat Perintah Perjalanan Dinas (SPPD).
 
-Menu << Kembali << digunakan untuk kembali ke halaman pilihan modul yaitu halaman pilihan Modul SPJ.
+Menu **<< Kembali <<** digunakan untuk kembali ke halaman pilihan modul yaitu halaman pilihan Modul SPJ.
 
 Pada pojok kanan atas tersedia ikon pengguna serta status pengguna aplikasi, dan terdapat pilihan menu
 1. Beranda; digunakan untuk kembali ke menu awal / halaman SPJ (Masih dalam tahap pengembangan)
